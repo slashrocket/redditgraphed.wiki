@@ -9,3 +9,4 @@
 * Clean up the top navbar and make it pretty and unique
 * Make the initial landing on the site pretty and eye catching
 * Improve ease of learning for how to use the site on first viewing
+- [ ]
