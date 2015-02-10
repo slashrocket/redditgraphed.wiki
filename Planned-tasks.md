@@ -1,6 +1,7 @@
 ## Planned tasks on the improvement and development of Redditgraphed ##
 ### Just pick a task and get started, if you think a task requires further planning, mention so on [Slack](https://learnrails.slack.com/messages/redditgraphed)###
 
+* Create Score table to minimize duplicates in Subscriber table.
 * Create several different pages for different graph types (Ex. 'bar graph of most popular subreddits today')
 * Use a pretty hamburger in the top right to traverse pages (http://codepen.io/lbebber/pen/LELBEo)
 * Consider ways to purge old data while still keeping charting in tact (due to database storage concerns)
